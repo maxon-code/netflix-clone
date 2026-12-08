@@ -28,9 +28,7 @@ export function TitleCard({ item, onSelect }: TitleCardProps) {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent opacity-0 transition group-hover:opacity-100" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 transition duration-300 group-hover:opacity-100 group-focus-within:opacity-100">
           <span className="grid h-12 w-12 place-items-center rounded-full bg-white/95 text-black backdrop-blur">
-            <svg className="ml-0.5 h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M8 5v14l11-7z" />
-            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"><g transform="translate(-0.45 0)"><path d="M6.16 3.88C6.51 3.77 7.11 3.91 7.79 4.26C8.15 4.45 18.2 10.35 18.51 10.56C19.08 10.94 19.42 11.29 19.57 11.65C19.65 11.84 19.65 12.16 19.57 12.35C19.42 12.71 19.08 13.07 18.51 13.44C18.2 13.65 8.16 19.55 7.79 19.74C6.21 20.56 5.42 20.16 5.28 18.46C5.24 18.05 5.24 5.95 5.28 5.54C5.36 4.57 5.64 4.05 6.16 3.88Z" fill="#000000"/></g></svg>
           </span>
                 </div>
             </button>
@@ -44,9 +42,7 @@ export function TitleCard({ item, onSelect }: TitleCardProps) {
             {item.year} <span className="px-1 text-neutral-700">·</span> {item.genre}
           </span>
                     <span className="inline-flex shrink-0 items-center gap-1.5 text-stone-300">
-                        <svg className="h-3 w-3 fill-amber-400" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="m12 2 2.4 7.2H22l-6.1 4.5 2.3 7.3-6.2-4.5-6.2 4.5 2.3-7.3L2 9.2h7.6L12 2Z" />
-                        </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"><g transform="translate(0 0.48)"><path d="M12 3L14.59 9.04L21.13 9.63L16.18 13.96L17.64 20.37L12 17L6.36 20.37L7.82 13.96L2.87 9.63L9.41 9.04L12 3Z" fill="#ffb900"/></g></svg>
                         {item.rating}
                     </span>
                 </div>

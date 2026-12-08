@@ -61,10 +61,7 @@ export function Header({
 
             {showSearch && (
                 <label className="ml-auto flex w-32 items-center gap-2 pb-1.5 text-stone-500 transition focus-within:border-amber-400/60 sm:w-44">
-                    <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
-                        <circle cx="11" cy="11" r="7" />
-                        <path d="m20 20-3.5-3.5" />
-                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="10.5" cy="10.5" r="7" fill="none" stroke="#FAF9F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/><path d="M15.6 15.6L20.5 20.5" fill="none" stroke="#FAF9F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/><path d="M7.5 10.5A3 3 0 0 1 10.5 7.5" fill="none" stroke="#F8F9FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10"/></svg>
                     <input
                         className="w-full bg-transparent text-xs text-stone-100 outline-none placeholder:text-stone-500"
                         value={query}
