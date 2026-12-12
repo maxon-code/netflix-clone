@@ -11,9 +11,9 @@ type HeaderProps = {
 }
 
 const NAV_ITEMS: { label: string; kind: MediaKindFilter; to: string }[] = [
-    { label: 'Главная', kind: 'all', to: '/' },
-    { label: 'Фильмы', kind: 'movie', to: '/?kind=movie#catalog' },
-    { label: 'Сериалы', kind: 'tv', to: '/?kind=tv#catalog' },
+    { label: 'Home', kind: 'all', to: '/' },
+    { label: 'Movies', kind: 'movie', to: '/?kind=movie#catalog' },
+    { label: 'Serials', kind: 'tv', to: '/?kind=tv#catalog' },
 ]
 
 export function Header({
@@ -66,15 +66,15 @@ export function Header({
                         className="w-full bg-transparent text-xs text-stone-100 outline-none placeholder:text-stone-500"
                         value={query}
                         onChange={(event) => onQueryChange?.(event.target.value)}
-                        placeholder="Поиск по каталогу"
-                        aria-label="Поиск по каталогу"
+                        placeholder="Catalog search"
+                        aria-label="Catalog search"
                     />
                     {query && (
                         <button
                             type="button"
                             onClick={() => onQueryChange?.('')}
                             className="min-h-8 min-w-8 text-base text-stone-400 hover:text-white"
-                            aria-label="Очистить поиск"
+                            aria-label="Clear search"
                         >
                             ×
                         </button>

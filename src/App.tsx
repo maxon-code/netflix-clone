@@ -14,9 +14,9 @@ import type { MediaKindFilter, Title } from './types/title'
 const FEATURED_TITLES = TITLES.slice(0, 3)
 
 const SECTION_TITLES: Record<MediaKindFilter, string> = {
-    all: 'Весь каталог',
-    movie: 'Фильмы',
-    tv: 'Сериалы',
+    all: 'Catalog',
+    movie: 'Movies',
+    tv: 'Serials',
 }
 
 function HomePage() {
@@ -74,9 +74,9 @@ function HomePage() {
                     >
                         dubas<span className="text-amber-400">.</span>
                     </Link>
-                    <nav className="flex items-center gap-6" aria-label="Информация">
-                        <Link to="/about" className="no-underline transition hover:text-amber-300">О проекте</Link>
-                        <Link to="/contact" className="no-underline transition hover:text-amber-300">Контакты</Link>
+                    <nav className="flex items-center gap-6" aria-label="Information">
+                        <Link to="/about" className="no-underline transition hover:text-amber-300">About</Link>
+                        <Link to="/contact" className="no-underline transition hover:text-amber-300">Contacts</Link>
                     </nav>
                     <span>© 2026 dubas</span>
                 </footer>

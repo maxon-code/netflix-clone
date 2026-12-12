@@ -12,9 +12,9 @@ type CharacterCell = {
     settled: boolean
 }
 
-const GLYPHS = 'АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=/<>'.split('')
-const HOLD_SECONDS = 2.6
-const FLICKER_SECONDS = 0.055
+const GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#%&*+=/<>'.split('')
+const HOLD_SECONDS = 3.6
+const FLICKER_SECONDS = 0.255
 
 const randomGlyph = () => GLYPHS[Math.floor(Math.random() * GLYPHS.length)]
 
